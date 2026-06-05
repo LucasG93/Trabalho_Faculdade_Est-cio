@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>EcoBairro - Gestão de Coleta de Resíduos</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="/TrabalhoFaculdade/style.css">
+</head>
+    
+<body>
+
+<div class="alert" id="alerta">
+Lembrete ativado com sucesso!
+</div>
+
+<header>
+
+<nav>
+<div class="logo">🌱 EcoBairro</div>
+<button class="btn">Entrar</button>
+</nav>
+
+<div class="hero">
+<h1>Coleta Inteligente para um Bairro Mais Limpo</h1>
+
+<p>
+Receba lembretes automáticos dos dias de coleta,
+acompanhe o calendário, denuncie descarte irregular
+e ajude a manter sua comunidade organizada.
+</p>
+
+<br>
+
+<button class="btn" onclick="ativarLembrete()">
+Ativar Lembretes
+</button>
+</div>
+
+</header>
+
+<section class="cards">
+
+<div class="card">
+<h3>🗑️ Coleta de Lixo</h3>
+<p>Veja os dias e horários da coleta no seu bairro.</p>
+</div>
+
+<div class="card">
+<h3>♻️ Reciclagem</h3>
+<p>Saiba quando ocorre a coleta seletiva.</p>
+</div>
+
+<div class="card">
+<h3>🚚 Entulho</h3>
+<p>Solicite recolhimento de móveis e materiais grandes.</p>
+</div>
+
+<div class="card">
+<h3>📢 Denúncias</h3>
+<p>Informe descarte irregular diretamente pelo sistema.</p>
+</div>
+
+</section>
+
+<section class="dashboard">
+
+<div class="dashboard-box">
+
+<h2>Dashboard do Morador</h2>
+
+<p>Próxima coleta: <b>Sexta-feira às 08:00</b></p>
+
+<div class="stats">
+
+<div class="stat">
+<h2>342</h2>
+<p>Moradores</p>
+</div>
+
+<div class="stat">
+<h2>124</h2>
+<p>Coletas</p>
+</div>
+
+<div class="stat">
+<h2>18</h2>
+<p>Denúncias</p>
+</div>
+
+<div class="stat">
+<h2>9T</h2>
+<p>Entulho Recolhido</p>
+</div>
+
+</div>
+
+<div class="actions">
+<button class="action-btn">Solicitar Entulho</button>
+<button class="action-btn">Ver Calendário</button>
+<button class="action-btn">Pontos de Reciclagem</button>
+<button class="action-btn">Ranking Ambiental</button>
+</div>
+
+</div>
+
+</section>
+
+<section class="calendar">
+
+<h2>Calendário de Coleta</h2>
+
+<div class="table">
+
+<table>
+
+<tr>
+<th>Tipo</th>
+<th>Dia</th>
+<th>Horário</th>
+</tr>
+
+<tr>
+<td>Lixo Comum</td>
+<td>Segunda</td>
+<td>08:00</td>
+</tr>
+
+<tr>
+<td>Lixo Comum</td>
+<td>Quarta</td>
+<td>08:00</td>
+</tr>
+
+<tr>
+<td>Lixo Comum</td>
+<td>Sexta</td>
+<td>08:00</td>
+</tr>
+
+<tr>
+<td>Reciclagem</td>
+<td>Terça</td>
+<td>09:00</td>
+</tr>
+
+</table>
+
+</div>
+
+</section>
+
+<section class="denuncia">
+
+<h2>Registrar Denúncia</h2>
+
+<div class="form">
+
+<input type="text" placeholder="Seu nome">
+
+<input type="text" placeholder="Endereço">
+
+<textarea rows="5" placeholder="Descreva o problema"></textarea>
+
+<button class="action-btn" onclick="enviarDenuncia()">
+Enviar Denúncia
+</button>
+
+</div>
+
+</section>
+
+<footer>
+© 2026 EcoBairro - Projeto de Extensão Comunitária
+</footer>
+
+<script src="/TrabalhoFaculdade/script.js"></script>
+
+</body>
+</html>
